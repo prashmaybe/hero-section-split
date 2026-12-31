@@ -1,0 +1,14 @@
+/* Boodoo Hero Section (Split) — Minimal custom CSS.
+ * Layout, navbar, borders, buttons, spacing, and typography
+ * use native Boodoo framework classes and var(--boodoo-*) tokens.
+ */
+
+.boodoo-hero-split__brand-mark {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.boodoo-hero-split__media {
+  min-height: 22rem;
+  object-fit: cover;
+}

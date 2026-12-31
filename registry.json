@@ -1,0 +1,50 @@
+{
+  "slug": "hero-section-split",
+  "name": "hero-section-split",
+  "title": "Hero Section (Split)",
+  "version": "1.0.0",
+  "minBoodooVersion": "1.0.0",
+  "maxBoodooVersion": "1.4.7",
+  "description": "Split-screen editorial hero section with responsive navbar, dual pill CTAs, 3-column capability strip, and full-bleed right visual built with Boodoo components.",
+  "layer": "organism",
+  "platforms": [
+    "html",
+    "js",
+    "react",
+    "vue",
+    "react-native"
+  ],
+  "stacks": [
+    "html",
+    "js",
+    "react",
+    "vue",
+    "react-native"
+  ],
+  "dependencies": {},
+  "preview": "preview/index.html",
+  "repoUrl": "https://github.com/prashmaybe/hero-section-split",
+  "repository": "https://github.com/prashmaybe/hero-section-split",
+  "files": [
+    "html/hero-section-split.css",
+    "html/hero-section-split.html",
+    "js/hero-section-split.js",
+    "react/HeroSectionSplit.tsx",
+    "vue/HeroSectionSplit.vue",
+    "react-native/HeroSectionSplit.tsx",
+    "preview/index.html"
+  ],
+  "variants": {
+    "default": {
+      "description": "Split hero with left headline/CTAs, bottom capability strip, and right visual panel",
+      "files": [
+        "html/hero-section-split.css",
+        "html/hero-section-split.html",
+        "js/hero-section-split.js",
+        "react/HeroSectionSplit.tsx",
+        "vue/HeroSectionSplit.vue",
+        "react-native/HeroSectionSplit.tsx"
+      ]
+    }
+  }
+}
