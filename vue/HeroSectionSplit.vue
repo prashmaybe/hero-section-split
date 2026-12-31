@@ -11,7 +11,7 @@ const navOpen = ref(false);
 
 <template>
   <header class="border-bottom px-2 py-1">
-    <nav class="navbar navbar-expand-lg p-0" aria-label="Primary navigation">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
       <div class="d-flex align-items-center justify-content-between w-100">
         <a href="#top" class="navbar-brand m-0 d-inline-flex align-items-center gap-0.5 text-decoration-none text-body" aria-label="Home">
           <span class="boodoo-hero-split__brand-mark bg-dark text-white rounded-pill d-inline-flex align-items-center justify-content-center fw-bold fs-xs">G</span>

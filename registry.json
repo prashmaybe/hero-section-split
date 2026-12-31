@@ -2,7 +2,7 @@
   "slug": "hero-section-split",
   "name": "hero-section-split",
   "title": "Hero Section (Split)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minBoodooVersion": "1.0.0",
   "maxBoodooVersion": "1.4.7",
   "description": "Split-screen editorial hero section with responsive navbar, dual pill CTAs, 3-column capability strip, and full-bleed right visual built with Boodoo components.",

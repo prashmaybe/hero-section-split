@@ -12,7 +12,7 @@ export function HeroSectionSplit({ onCtaClick, className = '' }: HeroSectionSpli
   return (
     <div className={className || undefined}>
       <header className="border-bottom px-2 py-1">
-        <nav className="navbar navbar-expand-lg p-0" aria-label="Primary navigation">
+        <nav className="navbar navbar-expand-lg" aria-label="Primary navigation">
           <div className="d-flex align-items-center justify-content-between w-100">
             <a href="#top" className="navbar-brand m-0 d-inline-flex align-items-center gap-0.5 text-decoration-none text-body" aria-label="Home">
               <span className="boodoo-hero-split__brand-mark bg-dark text-white rounded-pill d-inline-flex align-items-center justify-content-center fw-bold fs-xs">G</span>
